@@ -71,6 +71,20 @@ uv run python -c "import feedparser, trafilatura; print('ok')"
  
 `uv run` uses the virtual environment automatically, so there is no need to activate it.
 
+### 5. Start the database
+
+Copy the example settings and choose a password in `.env`:
+
+```bash
+cp .env.example .env
+```
+
+With Docker Desktop running, start PostgreSQL:
+
+```bash
+docker compose up -d
+```
+
 ## Dependencies
  
 | Package | What it is for |
